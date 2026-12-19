@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="رسانه تخصصی فوتبال اروپا؛ آخرین اخبار، نقل‌وانتقالات و نتایج زنده مسابقات." />
+  <title>خط اول | رسانه تخصصی فوتبال اروپا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span id="today-label">رسانه تخصصی فوتبال اروپا</span>
+      <span class="top-note"><i class="live-dot"></i> نبض فوتبال، لحظه‌به‌لحظه</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="خط اول">
+        <span class="brand-mark">۹۰</span>
+        <span class="brand-copy"><strong>خط اول</strong><small>FIRST LINE · FOOTBALL</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="باز کردن منو">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <a class="active" href="#home">صفحه اصلی</a>
+        <a href="#news">آخرین اخبار</a>
+        <a href="#transfers">نقل‌وانتقالات</a>
+        <a href="#live">نتایج زنده</a>
+        <a href="#analysis">تحلیل و بررسی</a>
+      </nav>
+      <a class="header-cta" href="#live"><span class="pulse"></span> مسابقات امروز</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero-section container">
+      <div class="hero-main" id="hero-main">
+        <img class="hero-image" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kylian_Mbapp%C3%A9_2022.jpg" alt="کیلیان امباپه" onerror="this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1400&q=85'">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="eyebrow"><span></span> پرونده ویژه خط اول</span>
+          <h1>فوتبال اروپا؛ جایی که هر لحظه یک داستان تازه آغاز می‌شود</h1>
+          <p>از نبض بازار نقل‌وانتقالات تا حساس‌ترین رقابت‌های قاره سبز؛ فوتبال را عمیق‌تر دنبال کنید.</p>
+          <a class="yellow-button" href="#news">خواندن آخرین خبرها <b>←</b></a>
+        </div>
+        <div class="hero-count">۰۱ <span>/ ۰۳</span></div>
+      </div>
+      <aside class="hero-side">
+        <div class="side-heading"><span>روی خط خبر</span><i></i></div>
+        <article class="side-story">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Erling_Haaland_2023.jpg" alt="ارلینگ هالند" onerror="this.src='https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=500&q=80'">
+          <div><span class="tag">لیگ برتر</span><h3>ستاره‌ها و رقابت نفس‌گیر در کورس قهرمانی اروپا</h3><small>گزارش ویژه · ۵ دقیقه مطالعه</small></div>
+        </article>
+        <article class="side-story">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jude_Bellingham_2023.jpg" alt="جود بلینگام" onerror="this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=500&q=80'">
+          <div><span class="tag tag-blue">لالیگا</span><h3>نسل تازه ستاره‌ها؛ چه کسی فرمانروای آینده است؟</h3><small>تحلیل · ۴ دقیقه مطالعه</small></div>
+        </article>
+        <div class="side-stat"><strong>۵</strong><span>لیگ بزرگ اروپا<br>در یک نگاه</span><b>+</b></div>
+      </aside>
+    </section>
+
+    <section class="ticker-wrap">
+      <div class="container ticker">
+        <span class="ticker-label"><i class="live-dot"></i> خبر فوری</span>
+        <div class="ticker-track" id="ticker-track"><span>آخرین خبرهای فوتبال اروپا را در خط اول دنبال کنید.</span></div>
+        <span class="ticker-date" id="ticker-date">LIVE</span>
+      </div>
+    </section>
+
+    <section class="container section-block" id="live">
+      <div class="section-heading">
+        <div><span class="section-kicker">MATCH CENTER</span><h2>مرکز مسابقات <em>زنده</em></h2><p>نتایج، زمان شروع و وضعیت مسابقات منتخب فوتبال اروپا</p></div>
+        <div class="live-status"><i class="live-dot"></i> بروزرسانی خودکار <b id="last-updated">در حال دریافت...</b></div>
+      </div>
+      <div class="match-toolbar">
+        <div class="match-tabs" id="league-tabs">
+          <button class="selected" data-league="all">همه مسابقات</button>
+          <button data-league="eng.1">لیگ برتر انگلیس</button>
+          <button data-league="esp.1">لالیگا</button>
+          <button data-league="ger.1">بوندسلیگا</button>
+          <button data-league="ita.1">سری آ</button>
+          <button data-league="fra.1">لوشامپیونه</button>
+        </div>
+        <span class="refresh-note"><span class="refresh-icon">↻</span> هر ۶۰ ثانیه</span>
+      </div>
+      <div class="matches-grid" id="matches-grid">
+        <div class="loading-card"><span class="loader"></span><p>در حال دریافت آخرین وضعیت مسابقات...</p></div>
+      </div>
+      <p class="data-disclaimer" id="scores-disclaimer">اطلاعات مسابقات از سرویس داده ورزشی دریافت می‌شود؛ در صورت اختلال منبع، آخرین وضعیت در دسترس نمایش داده خواهد شد.</p>
+    </section>
+
+    <section class="container section-block" id="news">
+      <div class="section-heading">
+        <div><span class="section-kicker">THE LATEST</span><h2>تازه‌ترین <em>خبرها</em></h2><p>روایت اتفاقات مهم فوتبال در اروپا</p></div>
+        <a class="text-link" href="#news-grid">مشاهده همه خبرها <b>←</b></a>
+      </div>
+      <div class="news-layout">
+        <div class="featured-news" id="featured-news">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vin%C3%ADcius_J%C3%BAnior_2023.jpg" alt="وینیسیوس جونیور" onerror="this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=85'">
+          <div class="featured-caption"><span class="tag">نگاه خط اول</span><h3>ستاره‌های بزرگ، تصمیم‌های بزرگ؛ بازار فوتبال اروپا زیر ذره‌بین</h3><p>تحلیل روندها و خبرهای مهمی که می‌توانند معادلات فصل را تغییر دهند.</p><a href="#transfers">ورود به پرونده <b>←</b></a></div>
+        </div>
+        <div class="news-grid" id="news-grid">
+          <article class="news-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kevin_De_Bruyne_2019.jpg" alt="کوین دی‌بروینه" onerror="this.src='https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=700&q=80'">
+            <div class="news-card-body"><span class="tag tag-blue">تحلیل</span><h3>نقش رهبران میانی در فوتبال مدرن؛ فراتر از پاس گل</h3><small>تحلیل تاکتیکی <b>•</b> ۶ دقیقه</small></div>
+          </article>
+          <article class="news-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed_Salah_2023.jpg" alt="محمد صلاح" onerror="this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=80'">
+            <div class="news-card-body"><span class="tag">لیگ برتر</span><h3>رقابت در بالای جدول؛ جزئیات تعیین‌کننده فصل</h3><small>گزارش <b>•</b> ۳ دقیقه</small></div>
+          </article>
+          <article class="news-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lamine_Yamal_2024.jpg" alt="لامین یامال" onerror="this.src='https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=700&q=80'">
+            <div class="news-card-body"><span class="tag tag-blue">استعدادها</span><h3>نسل جدید فوتبال اروپا و ظهور چهره‌های متفاوت</h3><small>استعدادشناسی <b>•</b> ۴ دقیقه</small></div>
+          </article>
+          <article class="news-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Kane_2023.jpg" alt="هری کین" onerror="this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=80'">
+            <div class="news-card-body"><span class="tag">بوندسلیگا</span><h3>مهاجمان شماره ۹؛ هنر تمام‌کنندگی در فوتبال امروز</h3><small>بررسی فنی <b>•</b> ۵ دقیقه</small></div>
+          </article>
+        </div>
+      </div>
+      <div class="news-feed-heading"><span>از رسانه‌های فوتبال اروپا</span><small id="news-feed-status">در حال دریافت خبرها...</small></div>
+      <div class="external-news-list" id="external-news-list">
+        <div class="feed-placeholder">خبرهای تازه پس از اتصال به منبع خبری نمایش داده می‌شوند.</div>
+      </div>
+    </section>
+
+    <section class="transfer-section" id="transfers">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <div><span class="section-kicker">TRANSFER MARKET</span><h2>بازار <em>نقل‌وانتقالات</em></h2><p>شایعات، مذاکرات و جابه‌جایی‌های مهم فوتبال اروپا</p></div>
+          <span class="transfer-window">TRANSFER WATCH <b>●</b></span>
+        </div>
+        <div class="transfer-grid">
+          <article class="transfer-card">
+            <div class="transfer-player"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Victor_Osimhen_2023.jpg" alt="ویکتور اوسیمن" onerror="this.src='https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=700&q=80'"><span class="transfer-number">01</span></div>
+            <div class="transfer-info"><span class="transfer-label">پرونده نقل‌وانتقالاتی</span><h3>ویکتور اوسیمن</h3><p>پیگیری وضعیت مهاجم و مقصد احتمالی او در بازار اروپا.</p><div class="transfer-route"><span>باشگاه فعلی</span><i>←</i><span>مقصد احتمالی</span></div><small>وضعیت: نیازمند تأیید منابع معتبر</small></div>
+          </article>
+          <article class="transfer-card">
+            <div class="transfer-player"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Florian_Wirtz_2022.jpg" alt="فلوریان ویرتز" onerror="this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=80'"><span class="transfer-number">02</span></div>
+            <div class="transfer-info"><span class="transfer-label">رصد استعدادها</span><h3>فلوریان ویرتز</h3><p>رقابت باشگاه‌های بزرگ برای جذب ستاره‌های خلاق.</p><div class="transfer-route"><span>باشگاه فعلی</span><i>←</i><span>مقصد احتمالی</span></div><small>وضعیت: نیازمند تأیید منابع معتبر</small></div>
+          </article>
+          <article class="transfer-card">
+            <div class="transfer-player"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Fernandes_2021.jpg" alt="برونو فرناندز" onerror="this.src='https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=700&q=80'"><span class="transfer-number">03</span></div>
+            <div class="transfer-info"><span class="transfer-label">نبض بازار</span><h3>برونو فرناندز</h3><p>بررسی آینده ستاره‌ها و برنامه باشگاه‌ها برای پنجره پیش‌رو.</p><div class="transfer-route"><span>باشگاه فعلی</span><i>←</i><span>مقصد احتمالی</span></div><small>وضعیت: نیازمند تأیید منابع معتبر</small></div>
+          </article>
+        </div>
+        <p class="transfer-warning">این کارت‌ها نمونه طراحی هستند، نه ادعای وجود مذاکره یا انتقال قطعی. خبر نقل‌وانتقالاتی باید با منبع و تاریخ انتشار معتبر تأیید شود.</p>
+      </div>
+    </section>
+
+    <section class="container section-block" id="analysis">
+      <div class="analysis-banner">
+        <div><span class="section-kicker">BEYOND THE SCORE</span><h2>فوتبال فقط نتیجه نیست؛ <em>جزئیات مهم‌اند.</em></h2><p>تحلیل تاکتیکی، آمار بازیکنان و داستان‌های پشت پرده فوتبال اروپا.</p><a class="yellow-button" href="#news">ورود به دنیای تحلیل <b>←</b></a></div>
+        <div class="analysis-art"><div class="circle circle-one"></div><div class="circle circle-two"></div><span>90<small>MIN</small></span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">۹۰</span><span class="brand-copy"><strong>خط اول</strong><small>FIRST LINE · FOOTBALL</small></span></a>
+      <p>رسانه تخصصی فوتبال اروپا؛ خبر، تحلیل و نبض مسابقات.</p>
+      <span>© <span id="year"></span> خط اول</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
